@@ -1,1 +1,47 @@
-
+{
+  "schemaVersion": "2.0",
+  "metadata": {
+    "school": "동명대학교",
+    "year": "2026",
+    "semester": "2학기",
+    "course": "동양사상과 인성",
+    "week": "15",
+    "title": "휴강 안내 · 기말고사",
+    "sourceSection": "기말고사",
+    "sourceTitle": "수업 운영 안내",
+    "sourceAuthor": "한민수(서담)",
+    "lessonType": "holiday"
+  },
+  "design": {
+    "tone": "calm",
+    "variationPolicy": "휴강 안내를 한 장의 카드로 간결하게 표시한다.",
+    "recommendedVariants": {
+      "HERO": [
+        "calm",
+        "poster",
+        "editorial"
+      ]
+    }
+  },
+  "lesson": {
+    "coreQuestion": "15주차 수업은 왜 진행되지 않나요?",
+    "oneSentence": "기말고사로 인해 15주차 정규 수업은 휴강입니다.",
+    "estimatedMinutes": 1
+  },
+  "blocks": [
+    {
+      "id": "hero-01",
+      "type": "HERO",
+      "variant": "calm",
+      "eyebrow": "WEEK 15 · NO CLASS",
+      "title": "기말고사 휴강",
+      "subtitle": "기말고사로 인해 이번 주 정규 수업은 진행하지 않습니다. 별도의 학습 자료는 없습니다.",
+      "detailLabel": "휴강 사유",
+      "coreQuestion": "기말고사"
+    }
+  ],
+  "finalQuiz": {
+    "title": "퀴즈 없음",
+    "questions": []
+  }
+}
