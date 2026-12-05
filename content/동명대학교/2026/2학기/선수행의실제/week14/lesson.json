@@ -1,1 +1,388 @@
-
+{
+  "schemaVersion": "2.0",
+  "metadata": {
+    "school": "동명대학교",
+    "year": "2026",
+    "semester": "2학기",
+    "course": "선수행의실제",
+    "week": "[확인 필요]",
+    "title": "자신을 알아내려 하지 않는 수행",
+    "sourceSection": "PDF 10쪽 처음부터 11쪽 「자신의 마음 이해하기」 제목 직전까지 · 「자신이 누구인지 알아내려 하지 말라」",
+    "sourceTitle": "선(禪)의 삶과 명상 수행",
+    "sourceAuthor": "스즈키 순류(발췌문 저자)"
+  },
+  "design": {
+    "tone": "calm",
+    "variationPolicy": "게송의 흐름, 거울을 보는 두 태도, 선당 규칙의 역할을 다른 카드 형식으로 배치한다.",
+    "recommendedVariants": {
+      "HERO": [
+        "calm",
+        "poster",
+        "editorial"
+      ],
+      "COMPARE": [
+        "dual-lens",
+        "debate",
+        "stacked-contrast",
+        "mirror"
+      ],
+      "CHECKPOINT": [
+        "soft",
+        "focus",
+        "compact"
+      ],
+      "FLOW": [
+        "path",
+        "ladder",
+        "ribbon"
+      ],
+      "CONCEPT_MAP": [
+        "orbit",
+        "constellation",
+        "hub"
+      ],
+      "SPECTRUM": [
+        "axis",
+        "thermometer",
+        "steps"
+      ],
+      "RECAP": [
+        "magazine",
+        "checklist",
+        "bento"
+      ]
+    }
+  },
+  "lesson": {
+    "coreQuestion": "자신이 누구인지 알아내려 할 때는 왜 오히려 자기 자신을 놓치며, 좌선에서는 어떻게 자신을 만날까요?",
+    "oneSentence": "자신에 대한 관념이나 성취 기대를 붙들지 않고 좌선 한 번 한 번을 실천할 때, 자신의 길에서 자신을 만납니다.",
+    "estimatedMinutes": 12
+  },
+  "blocks": [
+    {
+      "id": "hero-01",
+      "type": "HERO",
+      "variant": "editorial",
+      "eyebrow": "선수행의실제 · PDF 10~11쪽",
+      "title": "자신을 알아내려 하지 않는 수행",
+      "subtitle": "도잔 선사의 물에 비친 모습에서 선당의 규칙까지, 수행 속에서 자신을 만나는 길을 읽습니다.",
+      "coreQuestion": "자신을 알아내려는 것과 수행에서 자신을 만나는 것은 어떻게 다를까요?",
+      "sourceRef": "PDF 10쪽~11쪽 「자신의 마음 이해하기」 직전"
+    },
+    {
+      "id": "bigidea-01",
+      "type": "BIG_IDEA",
+      "variant": "poster",
+      "title": "알아내기와 만나기는 다르다",
+      "message": "이 글은 자신을 찾지 말라는 말과 좌선에서 자신을 발견하라는 말을 함께 제시합니다.",
+      "claim": "자신을 규정하려고 애쓰기보다, 좌선 한 번 한 번에서 자기 자신을 발견합니다.",
+      "explain": "자신을 알아내려는 마음은 자기중심적이고 제한되어 있어, 그렇게 찾아낸 모습은 참된 자신과 멀어집니다.",
+      "evidence": [
+        "도잔 선사는 물에 비친 자신의 모습을 보고 깨달음의 게송을 지었습니다.",
+        "저자는 자기 발걸음을 내디딜 때 어디서든 자신을 만나는 일을 보살의 길이라 설명합니다."
+      ],
+      "sourceRef": "PDF 10쪽 도잔 선사의 게송과 해설"
+    },
+    {
+      "id": "flow-01",
+      "type": "FLOW",
+      "variant": "path",
+      "title": "게송에서 자기 길로",
+      "message": "도잔의 일화와 게송을 저자가 좌선의 실천으로 어떻게 읽는지 살펴봅니다.",
+      "steps": [
+        {
+          "kicker": "일화",
+          "title": "물에 비친 모습",
+          "text": "도잔 선사는 물에 비친 자신의 모습을 보고 게송을 지었습니다."
+        },
+        {
+          "kicker": "게송",
+          "title": "억지로 찾지 않기",
+          "text": "누구인지 알아내려 찾아낸 자신은 참된 자신과 멀어집니다."
+        },
+        {
+          "kicker": "저자의 해설",
+          "title": "자기 발걸음 내딛기",
+          "text": "자기 길을 걸을 때 어디서든 자신을 만나며, 저자는 이를 보살의 길이라 합니다."
+        }
+      ],
+      "sourceRef": "PDF 10쪽 게송과 좌선 해설"
+    },
+    {
+      "id": "compare-01",
+      "type": "COMPARE",
+      "variant": "mirror",
+      "title": "같은 반영을 보는 두 태도",
+      "message": "『보경삼매』의 역설은 무엇이 비치는가보다 어떻게 보는가에 주목하게 합니다.",
+      "left": {
+        "title": "자신을 알아내려 보기",
+        "tag": "상을 자기 규정의 근거로 삼음",
+        "items": [
+          {
+            "label": "바라보는 태도",
+            "value": "비친 모습을 보고 자신이 누구인지 알아내려 합니다."
+          },
+          {
+            "label": "저자의 해설",
+            "value": "그렇게 본 반영은 참된 자기 자신이 아닙니다."
+          }
+        ]
+      },
+      "right": {
+        "title": "비친 모습을 그저 보기",
+        "tag": "자기를 규정하려는 생각을 더하지 않음",
+        "items": [
+          {
+            "label": "바라보는 태도",
+            "value": "자신이 무엇인지 알아내려 하지 않고 그저 바라봅니다."
+          },
+          {
+            "label": "저자의 해설",
+            "value": "비친 것을 있는 그대로 볼 때 그것이 바로 자신이라고 설명합니다."
+          }
+        ]
+      },
+      "sourceRef": "PDF 10쪽 물·거울의 반영과 『보경삼매』"
+    },
+    {
+      "id": "checkpoint-01",
+      "type": "CHECKPOINT",
+      "variant": "soft",
+      "question": "거울에 비친 모습이 ‘바로 자기 자신’이라고 설명되는 경우는 언제인가요?",
+      "choices": [
+        "거울 속 상을 분석해 정체성을 확정할 때",
+        "거울을 보며 위대한 선사가 되려고 할 때",
+        "알아내려는 생각 없이 비친 모습을 바라볼 때",
+        "비친 모습과 실제 몸을 비교해 차이를 찾을 때"
+      ],
+      "answer": 2,
+      "explanation": "저자는 자기 자신을 규정하려는 생각 없이 그저 바라보는 태도를 강조합니다.",
+      "sourceRef": "PDF 10쪽 거울의 비유"
+    },
+    {
+      "id": "misconception-01",
+      "type": "MISCONCEPTION",
+      "variant": "flip",
+      "title": "목표에 매이지 않는다는 뜻",
+      "message": "성과를 얻으려는 태도를 비판한다고 해서 아무 행동이나 수행이 되는 것은 아닙니다.",
+      "items": [
+        {
+          "misconception": "깨달음을 얻거나 위대한 선사가 되는 목표에 매달려야 자신을 찾습니다.",
+          "correction": "글은 수행하기 전에도 이미 부처이며, 자기중심적으로 수행하면 오히려 자신을 잃는다고 봅니다."
+        },
+        {
+          "misconception": "자기 규정을 내려놓으라는 말은 무슨 행동이든 수행이라는 뜻입니다.",
+          "correction": "글은 그런 해석도 이기적으로 무언가를 얻으려는 생각에서 생긴 오해로 봅니다."
+        }
+      ],
+      "sourceRef": "PDF 10쪽 자기중심적 수행과 오해"
+    },
+    {
+      "id": "concept-01",
+      "type": "CONCEPT_MAP",
+      "variant": "hub",
+      "title": "선당 규칙은 무엇을 돕는가",
+      "message": "기대나 성과를 얻으려는 생각 없이 수행하기 어렵기에 규칙이 필요하다고 설명합니다.",
+      "nodes": [
+        {
+          "id": "rules",
+          "role": "center",
+          "label": "선당의 규칙",
+          "description": "자신에 대한 관념을 앞세우지 않고 규칙을 따릅니다."
+        },
+        {
+          "id": "release",
+          "role": "left",
+          "label": "자기중심성 내려놓기",
+          "description": "제대로 작동하지 않는 자기중심적 수행을 내려놓도록 돕습니다."
+        },
+        {
+          "id": "continue",
+          "role": "right",
+          "label": "수행 이어 가기",
+          "description": "규칙을 지키는 까닭은 수행을 계속하기 쉽게 하려는 것입니다."
+        },
+        {
+          "id": "benefit",
+          "role": "bottom",
+          "label": "자신과 타인",
+          "description": "윤리적 계율과 규칙을 따르는 일이 자신과 타인 모두에게 도움이 됩니다."
+        }
+      ],
+      "edges": [
+        {
+          "from": "rules",
+          "to": "release",
+          "relation": "내려놓도록 도움"
+        },
+        {
+          "from": "rules",
+          "to": "continue",
+          "relation": "쉽게 이어지도록 도움"
+        },
+        {
+          "from": "rules",
+          "to": "benefit",
+          "relation": "자타에 도움이 됨"
+        }
+      ],
+      "sourceRef": "PDF 10쪽 선당 규칙 대목~11쪽 지정 제목 직전"
+    },
+    {
+      "id": "checkpoint-02",
+      "type": "CHECKPOINT",
+      "variant": "focus",
+      "question": "저자가 선당에서 규칙을 따르는 까닭으로 제시한 것은 무엇인가요?",
+      "choices": [
+        "자기중심적 수행을 놓고 수행을 이어 가기 위해",
+        "어려운 규칙을 지켰다는 성취를 얻기 위해",
+        "남보다 뛰어난 수행자임을 보여 주기 위해",
+        "무엇을 하든 이미 수행임을 인정받기 위해"
+      ],
+      "answer": 0,
+      "explanation": "규칙은 자기중심적 수행을 내려놓고 참된 수행을 계속하기 쉽게 해 줍니다.",
+      "sourceRef": "PDF 10쪽 말미~11쪽 지정 제목 직전"
+    },
+    {
+      "id": "recap-01",
+      "type": "RECAP",
+      "variant": "checklist",
+      "title": "알아내기보다 실천 속에서 만나기",
+      "message": "자기 관념을 놓는다는 말과 수행을 이어 가는 일은 함께 갑니다.",
+      "mustRemember": [
+        "도잔의 게송은 자기 길에서 자신을 만나는 일을 말합니다.",
+        "비친 모습으로 자신을 규정하려는 일과 그저 바라보는 일은 다릅니다.",
+        "자기중심적 성취를 좇는 것도, 아무 행동이나 수행으로 여기는 것도 경계합니다.",
+        "선당 규칙은 수행을 지속하게 돕고 자신과 타인에게도 도움이 됩니다."
+      ],
+      "keywords": [
+        "도잔 선사",
+        "보경삼매",
+        "거울의 반영",
+        "보살의 길",
+        "자기중심적 수행",
+        "선당 규칙"
+      ],
+      "coreRelation": "자신을 규정하려는 관념 놓기 → 좌선 한 번 한 번 실천하기 → 자기 길에서 자신을 만남",
+      "sourceRef": "PDF 10쪽~11쪽 「자신의 마음 이해하기」 직전"
+    }
+  ],
+  "finalQuiz": {
+    "title": "종합 퀴즈 · 자기 길에서 자신 만나기",
+    "questions": [
+      {
+        "id": "q01",
+        "type": "multiple_choice",
+        "category": "concept",
+        "variant": "concept",
+        "question": "저자는 자신이 누구인지 알아내려 할 때 어떤 마음을 사용한다고 말하나요?",
+        "choices": [
+          "아무 기대도 없는 마음",
+          "자기중심적이고 제한된 마음",
+          "비친 것을 그저 바라보는 마음",
+          "윤리적 규칙을 따르는 마음"
+        ],
+        "answer": 1,
+        "explanation": "자신을 규정하려는 태도에는 자기중심적이고 제한된 마음이 작용한다고 설명합니다.",
+        "relatedBlockId": "bigidea-01"
+      },
+      {
+        "id": "q02",
+        "type": "multiple_choice",
+        "category": "flow",
+        "variant": "sequence",
+        "question": "도잔 선사의 일화에서 저자의 좌선 해설로 이어지는 순서로 알맞은 것은 무엇인가요?",
+        "choices": [
+          "거울 분석 → 정체성 확정 → 좌선 중단",
+          "선당 규칙 → 업적 평가 → 게송 작성",
+          "물에 비친 모습 → 게송 → 좌선에서 자신을 만남",
+          "깨달음 추구 → 자기 규정 → 다른 길로 옮김"
+        ],
+        "answer": 2,
+        "explanation": "도잔은 물에 비친 모습을 보고 게송을 지었고, 저자는 이를 좌선 한 번 한 번에서 자신을 발견하는 뜻으로 풀이합니다.",
+        "relatedBlockId": "flow-01"
+      },
+      {
+        "id": "q03",
+        "type": "multiple_choice",
+        "category": "compare",
+        "variant": "compare",
+        "question": "같은 자기 모습을 볼 때, 자신을 알아내려는 시선과 그저 바라보는 시선을 가르는 것은 무엇인가요?",
+        "choices": [
+          "물에 비친 상인지 거울에 비친 상인지",
+          "비친 상을 보는 시간이 긴지 짧은지",
+          "반영이 또렷하게 보이는지 흐릿한지",
+          "비친 상으로 자신을 규정하려 하는지"
+        ],
+        "answer": 3,
+        "explanation": "차이는 반영 자체가 아니라, 그것을 보며 자기 자신이 무엇인지 규정하려는 태도에 있습니다.",
+        "relatedBlockId": "compare-01"
+      },
+      {
+        "id": "q04",
+        "type": "multiple_choice",
+        "category": "misconception",
+        "variant": "correction",
+        "question": "‘자신을 알아내려 하지 말라’는 말을 오해한 것은 무엇인가요?",
+        "choices": [
+          "자기 관념을 앞세우지 않고 좌선합니다.",
+          "성과를 얻으려는 생각에 매이지 않습니다.",
+          "무슨 행동을 하든 참된 수행이라고 봅니다.",
+          "규칙을 따르면서 수행을 이어 갑니다."
+        ],
+        "answer": 2,
+        "explanation": "글은 아무 행동이나 수행이라고 생각하는 오해가 이기적이고 얻으려는 생각에서 생긴다고 설명합니다.",
+        "relatedBlockId": "misconception-01"
+      },
+      {
+        "id": "q05",
+        "type": "multiple_choice",
+        "category": "cause_effect",
+        "variant": "cause-effect",
+        "question": "기대나 얻으려는 생각 없이 수행하기 어려울 때, 선당 규칙은 어떤 역할을 하나요?",
+        "choices": [
+          "자기중심적 수행을 내려놓고 지속하도록 돕습니다.",
+          "규칙을 지키는 성취 자체를 최종 목표로 삼습니다.",
+          "스스로 위대한 선사임을 증명하게 합니다.",
+          "자신에 대한 관념을 더 굳게 지켜 줍니다."
+        ],
+        "answer": 0,
+        "explanation": "선당 규칙은 스스로 꾸민 자기중심적 수행을 내려놓고 수행을 계속하도록 돕습니다.",
+        "relatedBlockId": "concept-01"
+      },
+      {
+        "id": "q06",
+        "type": "multiple_choice",
+        "category": "author_claim",
+        "variant": "concept",
+        "question": "11쪽 첫머리에서 저자는 윤리적 계율과 규칙을 따르는 일이 누구에게 도움이 된다고 하나요?",
+        "choices": [
+          "규칙을 처음 배운 사람에게만",
+          "오래 수행한 사람에게만",
+          "다른 사람에게만",
+          "자기 자신과 다른 사람 모두에게"
+        ],
+        "answer": 3,
+        "explanation": "앞 절을 마무리하는 문장은 계율과 규칙이 자신과 타인 양쪽에 도움이 된다고 말합니다.",
+        "relatedBlockId": "concept-01"
+      },
+      {
+        "id": "q07",
+        "type": "short_answer",
+        "category": "keyword",
+        "variant": "short",
+        "question": "저자는 자신의 발걸음을 내디디며 어디서든 자신을 만나는 길을 무엇이라 부르나요?",
+        "acceptableAnswers": [
+          "보살의 길",
+          "보살의길"
+        ],
+        "requiredKeywords": [
+          "보살"
+        ],
+        "answer_text": "보살의 길",
+        "explanation": "저자는 도잔의 게송을 자기 길에서 자신을 만나는 수행으로 읽고, 이를 보살의 길이라 부릅니다.",
+        "relatedBlockId": "flow-01"
+      }
+    ]
+  }
+}
