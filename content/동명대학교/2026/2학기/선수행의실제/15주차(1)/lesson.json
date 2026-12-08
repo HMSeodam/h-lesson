@@ -1,1 +1,446 @@
-
+{
+  "schemaVersion": "2.0",
+  "metadata": {
+    "school": "동명대학교",
+    "year": "2026",
+    "semester": "2학기",
+    "course": "선수행의실제",
+    "week": "15-1",
+    "title": "15주차-1(4주차 보강)",
+    "sourceSection": "PDF 11쪽 「자신의 마음 이해하기」부터 13쪽 「자기 머리 위에 다른 머리를 얹지 말라」 제목 직전까지",
+    "sourceTitle": "선(禪)의 삶과 명상 수행",
+    "sourceAuthor": "스즈키 순류(발췌문 저자)"
+  },
+  "design": {
+    "tone": "calm",
+    "variationPolicy": "선의 세 가지 태도, 청소 일화의 전개, 묘비의 대비, 작은 방과 제약의 관계를 다른 카드 형식으로 구성한다.",
+    "recommendedVariants": {
+      "HERO": [
+        "calm",
+        "poster",
+        "editorial"
+      ],
+      "COMPARE": [
+        "dual-lens",
+        "debate",
+        "stacked-contrast",
+        "mirror"
+      ],
+      "CHECKPOINT": [
+        "soft",
+        "focus",
+        "compact"
+      ],
+      "FLOW": [
+        "path",
+        "ladder",
+        "ribbon"
+      ],
+      "CONCEPT_MAP": [
+        "orbit",
+        "constellation",
+        "hub"
+      ],
+      "SPECTRUM": [
+        "axis",
+        "thermometer",
+        "steps"
+      ],
+      "RECAP": [
+        "magazine",
+        "checklist",
+        "bento"
+      ]
+    }
+  },
+  "lesson": {
+    "coreQuestion": "마음을 생각으로 재지 않고 하는 일에 임할 때, 어떻게 주어진 제약 속에서 자기 자신을 발견할 수 있을까요?",
+    "oneSentence": "마음을 확정하려는 생각과 환경을 따지는 분별을 내려놓을 때, 지금 하는 일과 주어진 제약 속에서 자기 자신을 발견할 수 있다고 설명합니다.",
+    "estimatedMinutes": 15
+  },
+  "blocks": [
+    {
+      "id": "hero-01",
+      "type": "HERO",
+      "variant": "editorial",
+      "eyebrow": "15주차-1(4주차 보강)",
+      "title": "자신의 마음 이해하기",
+      "subtitle": "새벽 청소, 난요의 작은 돌, 자기만의 방을 통해 자기 자신을 발견하는 길을 살펴봅니다.",
+      "coreQuestion": "마음을 이해하려면 왜 먼저 그 마음을 확실하게 알아내려는 노력을 놓아야 할까요?",
+      "sourceRef": "PDF 11쪽 「자신의 마음 이해하기」~13쪽 지정 제목 직전"
+    },
+    {
+      "id": "bigidea-01",
+      "type": "BIG_IDEA",
+      "variant": "poster",
+      "title": "생각으로 재지 않고 그저 하기",
+      "message": "마음을 정확히 규정하는 일과, 마음이 움직이는 그대로 일을 하는 일을 구별합니다.",
+      "claim": "마음이 어떤지 확실히 알려 할 때보다, 마음이 움직이는 그대로 무언가를 할 때 자기 자신을 이해할 수 있습니다.",
+      "explain": "저자는 과거의 마음은 물론 지금 작용하는 마음도 정확히 붙잡을 수 없다는 강의를 듣고 자신의 경험을 돌아봅니다.",
+      "evidence": [
+        "마음의 순수함을 확정하려는 동안 오히려 마음이 이리저리 헤맸습니다.",
+        "저자는 구도심을 재려는 노력을 놓고 하던 일을 이어 갔습니다."
+      ],
+      "sourceRef": "PDF 11쪽 「자신의 마음 이해하기」~12쪽 첫 두 문단"
+    },
+    {
+      "id": "bento-01",
+      "type": "BENTO_SUMMARY",
+      "variant": "bento",
+      "title": "있는 그대로 대하는 세 방식",
+      "message": "문제는 눈 자체의 왜곡이 아니라, 보는 순간 해석을 덧붙인다는 점입니다.",
+      "items": [
+        {
+          "kicker": "봄",
+          "title": "보이는 모습 보기",
+          "text": "지적인 해석과 처음 보았던 모습이 같지 않음을 알아차립니다.",
+          "size": "wide"
+        },
+        {
+          "kicker": "수용",
+          "title": "그대로 받아들이기",
+          "text": "사물을 자신이 해석한 모습으로만 대하지 않습니다.",
+          "size": "small"
+        },
+        {
+          "kicker": "돌봄",
+          "title": "자라도록 보살피기",
+          "text": "사물이 자라는 그대로 잘 자라도록 보살핍니다.",
+          "size": "small"
+        }
+      ],
+      "sourceRef": "PDF 11쪽 「자신의 마음 이해하기」 앞부분"
+    },
+    {
+      "id": "flow-01",
+      "type": "FLOW",
+      "variant": "path",
+      "title": "새벽 청소에서 배운 것",
+      "message": "청소를 멈춘 것이 아니라, 청소하는 마음을 판정하려는 일을 놓았습니다.",
+      "steps": [
+        {
+          "kicker": "시작",
+          "title": "일찍 일어나 청소함",
+          "text": "도(道)를 구하는 마음을 알고 싶어 화장실 변기와 세면대를 닦습니다."
+        },
+        {
+          "kicker": "망설임",
+          "title": "동기가 순수한지 의심함",
+          "text": "들킬까 숨으면서도 마음속으로는 인정받고 싶은지 확신하지 못합니다."
+        },
+        {
+          "kicker": "전환",
+          "title": "심리학 강의를 들음",
+          "text": "과거의 마음도 지금 움직이는 마음도 정확히 붙잡을 수 없다는 말을 듣습니다."
+        },
+        {
+          "kicker": "실천",
+          "title": "확정하려는 노력 놓기",
+          "text": "누가 보는지에 매이지 않고 좋은 일을 한다는 생각을 앞세우지 않은 채 일합니다."
+        }
+      ],
+      "sourceRef": "PDF 11쪽 청소 일화~12쪽 첫 두 문단"
+    },
+    {
+      "id": "checkpoint-01",
+      "type": "CHECKPOINT",
+      "variant": "soft",
+      "question": "심리학 강의를 들은 뒤 저자가 그만둔 것은 무엇인가요?",
+      "choices": [
+        "청소와 같은 일상적인 일",
+        "심리학 강의를 듣는 일",
+        "자신의 구도심을 확실히 판정하려는 노력",
+        "사람들과 함께 생활하는 일"
+      ],
+      "answer": 2,
+      "explanation": "저자는 구도심의 성격을 확정하려는 노력을 놓았지만, 하던 일 자체는 계속했습니다.",
+      "sourceRef": "PDF 11쪽 마지막 문단~12쪽 첫 두 문단"
+    },
+    {
+      "id": "timeline-01",
+      "type": "TIMELINE",
+      "variant": "rail",
+      "title": "난요 에추의 묘비 이야기",
+      "message": "묘비의 크기를 두고 나온 대답이 작은 돌 하나의 의미로 이어집니다.",
+      "items": [
+        {
+          "date": "질문",
+          "title": "황제가 묘비를 물음",
+          "description": "죽음을 앞둔 난요는 황제의 사자에게 제자들에게 물으라고 합니다."
+        },
+        {
+          "date": "제자들의 제안",
+          "title": "나라 또는 온 세계",
+          "description": "한 제자는 나라만 한 묘비를, 다른 제자는 온 세계를 덮는 묘비를 제안합니다."
+        },
+        {
+          "date": "난요의 답",
+          "title": "옮길 수 있는 작은 돌",
+          "description": "난요는 들거나 옮길 수 있는 작은 돌 하나면 충분하다고 말합니다."
+        }
+      ],
+      "sourceRef": "PDF 12쪽 「자기 자신을 발견하기」 묘비 일화"
+    },
+    {
+      "id": "compare-01",
+      "type": "COMPARE",
+      "variant": "dual-lens",
+      "title": "온 세계와 작은 돌",
+      "message": "작은 돌이 모든 것을 덮는다는 말은 묘비의 물리적 크기를 겨루는 말이 아닙니다.",
+      "left": {
+        "title": "온 세계를 먼저 봄",
+        "tag": "범위를 넓혀야 자신을 볼 수 있다는 생각",
+        "items": [
+          {
+            "label": "일화",
+            "value": "제자는 온 세계를 덮을 묘비를 제안합니다."
+          },
+          {
+            "label": "한계",
+            "value": "자신을 보기 위해 온 우주부터 보려 하면 길을 잃습니다."
+          }
+        ]
+      },
+      "right": {
+        "title": "작은 돌부터 봄",
+        "tag": "지금 마주한 구체적인 것에 주목",
+        "items": [
+          {
+            "label": "일화",
+            "value": "난요는 들거나 옮길 수 있는 작은 돌을 택합니다."
+          },
+          {
+            "label": "의미",
+            "value": "저자는 작은 돌에서 자신과 모든 것을 함께 볼 수 있다고 풀이합니다."
+          }
+        ]
+      },
+      "sourceRef": "PDF 12쪽 작은 돌과 온 우주의 대비"
+    },
+    {
+      "id": "concept-01",
+      "type": "CONCEPT_MAP",
+      "variant": "hub",
+      "title": "작은 방과 수행 형식이 하는 일",
+      "message": "작은 방과 엄격한 자세는 주어진 제약 속에서 자신을 발견한다는 점에서 연결됩니다.",
+      "nodes": [
+        {
+          "id": "center",
+          "role": "center",
+          "label": "제약 속 자기 발견",
+          "description": "지금 있는 자리와 지켜야 할 형식 속에서도 참된 자신을 발견할 수 있습니다."
+        },
+        {
+          "id": "room",
+          "role": "left",
+          "label": "작은 방",
+          "description": "자기만의 작은 방에서 자신을 발견할 때 온 우주가 의미를 갖습니다."
+        },
+        {
+          "id": "form",
+          "role": "right",
+          "label": "엄격한 수행 형식",
+          "description": "다리를 꼬는 방법이 정해진 좌선 역시 자신을 발견하는 자리입니다."
+        },
+        {
+          "id": "joy",
+          "role": "bottom",
+          "label": "참된 기쁨",
+          "description": "주어진 제약에서 참된 기쁨을 발견하는 것이 온 우주를 깨닫는 길입니다."
+        }
+      ],
+      "edges": [
+        {
+          "from": "room",
+          "to": "center",
+          "relation": "지금 있는 자리"
+        },
+        {
+          "from": "form",
+          "to": "center",
+          "relation": "정해진 수행 방식"
+        },
+        {
+          "from": "center",
+          "to": "joy",
+          "relation": "제약 속에서 발견"
+        }
+      ],
+      "sourceRef": "PDF 12쪽 작은 방 이야기~13쪽 지정 제목 직전"
+    },
+    {
+      "id": "misconception-01",
+      "type": "MISCONCEPTION",
+      "variant": "flip",
+      "title": "좋고 나쁨을 따지기 전에",
+      "message": "저자는 방의 조건과 자유에 대한 관념을 앞세울 때 무엇을 놓치는지 짚습니다.",
+      "items": [
+        {
+          "misconception": "더 크고 좋은 방을 구해야 자기 자신을 발견할 수 있습니다.",
+          "correction": "방의 크기와 좋고 나쁨을 따지는 데 붙잡힐 때 오히려 자기의 참된 방을 놓칩니다."
+        },
+        {
+          "misconception": "모든 제약이 없어져야 참된 기쁨을 발견할 수 있습니다.",
+          "correction": "저자는 주어진 제약 속에서도 기쁨을 발견할 수 있으며, 그것이 수행의 길이라고 말합니다."
+        }
+      ],
+      "sourceRef": "PDF 13쪽 첫머리~지정 제목 직전"
+    },
+    {
+      "id": "checkpoint-02",
+      "type": "CHECKPOINT",
+      "variant": "focus",
+      "question": "저자는 어떤 때에 ‘자기의 참된 방’을 놓친다고 설명하나요?",
+      "choices": [
+        "방의 크기와 좋고 나쁨을 따지는 데 붙잡힐 때",
+        "지금 있는 작은 방에서 자신을 발견할 때",
+        "주어진 수행 형식 안에서 기쁨을 발견할 때",
+        "방을 평가하기 전에 바로 그 자리에 있을 때"
+      ],
+      "answer": 0,
+      "explanation": "저자는 방을 좋고 나쁨이나 크기로 따지기 전의 자리를 자기의 참된 방이라고 말합니다.",
+      "sourceRef": "PDF 13쪽 첫 문단"
+    },
+    {
+      "id": "recap-01",
+      "type": "RECAP",
+      "variant": "checklist",
+      "title": "지금 하는 일과 지금 있는 자리",
+      "message": "두 절은 마음이나 환경을 재기보다 그 일을 하고 그 자리에 있으라는 점에서 이어집니다.",
+      "mustRemember": [
+        "선은 사물을 있는 그대로 보고 받아들이며, 자라도록 보살피는 수행입니다.",
+        "구도심의 순수함을 확정하려는 노력은 놓되, 하던 일 자체는 이어 갑니다.",
+        "작은 돌과 작은 방은 자신을 발견하려고 멀리 갈 필요가 없음을 보여 줍니다.",
+        "주어진 제약 속에서 참된 기쁨을 발견하는 것이 온 우주를 깨닫는 길입니다."
+      ],
+      "keywords": [
+        "있는 그대로",
+        "구도심",
+        "난요 에추",
+        "작은 돌",
+        "작은 방",
+        "제약 속 기쁨"
+      ],
+      "coreRelation": "마음을 재는 생각 놓기 → 지금 하는 일에 임하기 → 주어진 제약 속에서 자신 발견하기",
+      "sourceRef": "PDF 11쪽 지정 제목~13쪽 지정 제목 직전"
+    }
+  ],
+  "finalQuiz": {
+    "title": "종합 퀴즈 · 마음 이해와 자기 발견",
+    "questions": [
+      {
+        "id": "q01",
+        "type": "multiple_choice",
+        "category": "concept",
+        "variant": "concept",
+        "question": "글에서 선 수행의 근본 목적을 설명한 말로 맞는 것은 무엇인가요?",
+        "choices": [
+          "사물을 보고 받아들이며 자라도록 보살피기",
+          "처음 본 모습보다 해석을 먼저 따르기",
+          "사물을 자신의 기준에 맞게 바꾸기",
+          "좋고 나쁨을 정한 뒤에만 보살피기"
+        ],
+        "answer": 0,
+        "explanation": "글은 있는 그대로 보는 일, 받아들이는 일, 잘 자라도록 보살피는 일을 선의 의미로 제시합니다.",
+        "relatedBlockId": "bento-01"
+      },
+      {
+        "id": "q02",
+        "type": "multiple_choice",
+        "category": "flow",
+        "variant": "sequence",
+        "question": "새벽 청소 일화의 전개 순서로 알맞은 것은 무엇인가요?",
+        "choices": [
+          "강의 듣기 → 청소 시작 → 동기 확신",
+          "청소 시작 → 동기 의심 → 강의 듣기 → 그냥 일함",
+          "동기 확신 → 칭찬 받기 → 강의 듣기",
+          "강의 듣기 → 동기 확신 → 청소 중단"
+        ],
+        "answer": 1,
+        "explanation": "저자는 청소하며 동기를 의심하다 강의를 듣고, 동기를 확정하려는 노력을 놓은 채 일을 이어 갔습니다.",
+        "relatedBlockId": "flow-01"
+      },
+      {
+        "id": "q03",
+        "type": "multiple_choice",
+        "category": "cause_effect",
+        "variant": "cause-effect",
+        "question": "저자가 사물을 있는 그대로 보기 어렵다고 말한 이유는 무엇인가요?",
+        "choices": [
+          "눈이 사물의 모습을 언제나 왜곡하기 때문에",
+          "사물을 볼 때마다 물체의 크기가 달라지기 때문에",
+          "보는 순간 이미 지적인 해석을 더하기 때문에",
+          "사물을 보려면 먼저 마음을 정확히 알아야 해서"
+        ],
+        "answer": 2,
+        "explanation": "저자는 눈의 왜곡이 아니라, 보는 순간 시작되는 해석 때문에 처음의 모습과 달라진다고 설명합니다.",
+        "relatedBlockId": "bento-01"
+      },
+      {
+        "id": "q04",
+        "type": "multiple_choice",
+        "category": "compare",
+        "variant": "compare",
+        "question": "난요의 작은 돌과 제자들이 제안한 묘비를 올바르게 비교한 것은 무엇인가요?",
+        "choices": [
+          "제자들은 작은 돌을, 난요는 큰 묘비를 골랐습니다.",
+          "난요와 제자들은 모두 온 세계를 덮고자 했습니다.",
+          "작은 돌은 큰 묘비가 완성될 때까지만 필요합니다.",
+          "제자들은 큰 묘비를, 난요는 작은 돌을 말했습니다."
+        ],
+        "answer": 3,
+        "explanation": "제자들은 나라나 온 세계를 덮는 묘비를 제안했고, 난요는 옮길 수 있는 작은 돌로 충분하다고 했습니다.",
+        "relatedBlockId": "timeline-01"
+      },
+      {
+        "id": "q05",
+        "type": "multiple_choice",
+        "category": "author_claim",
+        "variant": "concept",
+        "question": "저자는 어떤 때에 작은 방에서 온 우주가 자신에게 의미를 갖는다고 말하나요?",
+        "choices": [
+          "작은 방에서 참으로 자기 자신을 발견할 때",
+          "방의 넓이를 다른 사람과 비교할 때",
+          "작은 방을 떠나 특별한 체험을 할 때",
+          "제약을 전부 없애고 나서야 방에 앉을 때"
+        ],
+        "answer": 0,
+        "explanation": "저자는 자기만의 작은 방에서 자신을 발견할 수 있을 때 온 우주가 의미를 갖는다고 말합니다.",
+        "relatedBlockId": "concept-01"
+      },
+      {
+        "id": "q06",
+        "type": "multiple_choice",
+        "category": "misconception",
+        "variant": "correction",
+        "question": "두 절의 내용을 잘못 이해한 것은 무엇인가요?",
+        "choices": [
+          "자기 마음을 확정하지 않고도 일을 계속할 수 있습니다.",
+          "제약이 전혀 없어야 참된 기쁨을 발견할 수 있습니다.",
+          "저자는 엄격한 형식 속에서도 자기 발견을 말합니다.",
+          "조건을 따지는 데 붙잡히면 자기의 방을 놓칩니다."
+        ],
+        "answer": 1,
+        "explanation": "저자는 제약이 없어야 한다고 하지 않고, 제약 속에서 참된 기쁨을 발견하는 것이 길이라고 말합니다.",
+        "relatedBlockId": "misconception-01"
+      },
+      {
+        "id": "q07",
+        "type": "short_answer",
+        "category": "keyword",
+        "variant": "short",
+        "question": "젊은 저자가 그 참뜻을 알고 싶어 했던 ‘도를 구하는 마음’을 세 글자로 쓰세요.",
+        "acceptableAnswers": [
+          "구도심",
+          "求道心"
+        ],
+        "requiredKeywords": [
+          "구도심"
+        ],
+        "answer_text": "구도심(求道心)",
+        "explanation": "저자는 도를 구하는 마음인 구도심을 이해하고 싶어 청소를 시작했다고 회고합니다.",
+        "relatedBlockId": "flow-01"
+      }
+    ]
+  }
+}
