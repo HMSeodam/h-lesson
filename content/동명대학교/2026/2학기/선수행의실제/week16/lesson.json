@@ -1,1 +1,47 @@
-
+{
+  "schemaVersion": "2.0",
+  "metadata": {
+    "school": "동명대학교",
+    "year": "2026",
+    "semester": "2학기",
+    "course": "선수행의실제",
+    "week": "16",
+    "title": "기말고사",
+    "sourceSection": "16주차 기말고사",
+    "sourceTitle": "수업 운영 안내",
+    "sourceAuthor": "한민수(서담)",
+    "lessonType": "holiday"
+  },
+  "design": {
+    "tone": "calm",
+    "variationPolicy": "기말고사 안내를 한 장의 카드로 표시합니다.",
+    "recommendedVariants": {
+      "HERO": [
+        "calm",
+        "poster",
+        "editorial"
+      ]
+    }
+  },
+  "lesson": {
+    "coreQuestion": "16주차에는 무엇을 하나요?",
+    "oneSentence": "16주차는 기말고사입니다.",
+    "estimatedMinutes": 1
+  },
+  "blocks": [
+    {
+      "id": "hero-01",
+      "type": "HERO",
+      "variant": "calm",
+      "eyebrow": "16주차",
+      "title": "기말고사 안내",
+      "subtitle": "선수행의실제 16주차는 기말고사입니다.",
+      "detailLabel": "주차 일정",
+      "coreQuestion": "기말고사"
+    }
+  ],
+  "finalQuiz": {
+    "title": "퀴즈 없음",
+    "questions": []
+  }
+}
