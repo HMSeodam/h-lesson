@@ -1,1 +1,497 @@
-
+{
+  "schemaVersion": "2.0",
+  "metadata": {
+    "school": "동명대학교",
+    "year": "2026",
+    "semester": "2학기",
+    "course": "선수행의실제",
+    "week": "15-2",
+    "title": "마음을 밝히는 명상 (5주차 보강)",
+    "sourceSection": "PDF 25~40쪽 · 제2부 「마음을 밝히는 명상」",
+    "sourceTitle": "마음을 밝히는 명상 (The Mind Illuminated)",
+    "sourceAuthor": "쿨라다사 · 매슈 이머굿 · 제러미 그레이브스"
+  },
+  "design": {
+    "tone": "calm",
+    "variationPolicy": "단계별 과제는 흐름과 타임라인으로, 단계 지도와 실제 경험의 차이는 비교로, 의도의 원리는 정원 비유로 구성한다.",
+    "recommendedVariants": {
+      "HERO": [
+        "calm",
+        "poster",
+        "editorial"
+      ],
+      "COMPARE": [
+        "dual-lens",
+        "debate",
+        "stacked-contrast",
+        "mirror"
+      ],
+      "CHECKPOINT": [
+        "soft",
+        "focus",
+        "compact"
+      ],
+      "FLOW": [
+        "path",
+        "ladder",
+        "ribbon"
+      ],
+      "CONCEPT_MAP": [
+        "orbit",
+        "constellation",
+        "hub"
+      ],
+      "SPECTRUM": [
+        "axis",
+        "thermometer",
+        "steps"
+      ],
+      "RECAP": [
+        "magazine",
+        "checklist",
+        "bento"
+      ]
+    }
+  },
+  "lesson": {
+    "coreQuestion": "안정된 주의와 마음챙김을 함께 기르려면, 지금 단계에 맞는 의도를 어떻게 세우고 유지해야 할까요?",
+    "oneSentence": "명상의 열 단계는 현재의 장애에 맞는 의도를 반복해 주의와 마음챙김을 함께 기르고, 그 힘이 좌선 밖에서도 지속되게 하는 지도입니다.",
+    "estimatedMinutes": 22
+  },
+  "blocks": [
+    {
+      "id": "hero-01",
+      "type": "HERO",
+      "variant": "editorial",
+      "title": "마음을 밝히는 명상",
+      "sourceRef": "PDF 25~40쪽",
+      "eyebrow": "15-2주차(5주차 보강)",
+      "subtitle": "두 능력을 균형 있게 기르는 열 단계와 네 이정표를 살피고, 의도가 어떻게 습관이 되는지 배웁니다.",
+      "coreQuestion": "마음을 억지로 통제하지 않고 어떻게 훈련할 수 있을까요?"
+    },
+    {
+      "id": "bigidea-01",
+      "type": "BIG_IDEA",
+      "variant": "poster",
+      "title": "명상을 이끄는 두 날개",
+      "sourceRef": "PDF 26쪽",
+      "message": "주의의 안정과 마음챙김은 어느 하나로 대신할 수 없습니다.",
+      "claim": "안정된 주의와 마음챙김을 균형 있게 길러 평온(사마타)과 통찰(위빠사나)의 토대를 마련합니다.",
+      "explain": "마음챙김 없이 주의만 좁히면 둔해지기 쉽고, 주의가 불안정하면 마음챙김을 기르기 어렵습니다.",
+      "evidence": [
+        "사마타가 잠깐 나타나거나 통찰이 일어나는 일은 초기에도 가능합니다.",
+        "훈련이 깊어지면 통찰이 익어 갈 조건이 갖춰지지만 시점은 예측하기 어렵습니다.",
+        "이 접근법은 이미 하고 있는 명상과 병행하거나 준비 과정으로 삼을 수 있습니다."
+      ]
+    },
+    {
+      "id": "bento-01",
+      "type": "BENTO_SUMMARY",
+      "variant": "bento",
+      "title": "수행 지도를 읽는 법",
+      "sourceRef": "PDF 26~28쪽",
+      "message": "개요는 방향을 확인할 때, 세부 장과 중간 해설은 현재 과제를 살필 때 활용합니다.",
+      "items": [
+        {
+          "kicker": "개요",
+          "title": "열 단계와 이정표",
+          "text": "현재의 장애와 다음에 익힐 기술을 찾는 지도입니다.",
+          "size": "wide"
+        },
+        {
+          "kicker": "중간 해설",
+          "title": "주의와 알아차림",
+          "text": "첫 해설은 의식적 경험 모형을 통해 주의와 주변 알아차림을 소개합니다.",
+          "size": "small"
+        },
+        {
+          "kicker": "부록",
+          "title": "걷기 명상",
+          "text": "책은 초보자에게 걷기 명상을 일상 수행에 포함하기를 권합니다.",
+          "size": "small"
+        },
+        {
+          "kicker": "그림",
+          "title": "밧줄과 몰이막대기",
+          "text": "밧줄은 기민한 마음챙김, 몰이막대기는 강한 의도와 결의를 뜻합니다.",
+          "size": "small"
+        },
+        {
+          "kicker": "그림",
+          "title": "코끼리·원숭이·토끼",
+          "text": "코끼리는 마음, 원숭이는 주의 분산, 토끼는 미세한 둔함을 뜻합니다.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "compare-01",
+      "type": "COMPARE",
+      "variant": "dual-lens",
+      "title": "숙달 순서와 실제 좌선",
+      "sourceRef": "PDF 27~31쪽",
+      "message": "기술이 쌓이는 순서와 한 번의 명상에서 겪는 경험의 순서는 다를 수 있습니다.",
+      "left": {
+        "title": "기술의 숙달",
+        "tag": "앞 단계가 다음 단계의 토대",
+        "items": [
+          {
+            "label": "순서",
+            "value": "앞 단계의 기술을 숙달해야 다음 기술도 익힐 수 있습니다."
+          },
+          {
+            "label": "판단",
+            "value": "목표와 장애에 맞는 기술을 일관되게 쓸 수 있는지 살핍니다."
+          },
+          {
+            "label": "속도",
+            "value": "타고난 능력, 성실한 습관, 생활 조건과 스트레스의 영향을 받습니다."
+          }
+        ]
+      },
+      "right": {
+        "title": "실제 좌선",
+        "tag": "한 좌선 안에서도 단계 사이를 오감",
+        "items": [
+          {
+            "label": "변동",
+            "value": "앉아 있는 동안에도 높은 단계의 경험과 낮은 단계의 장애가 오갈 수 있습니다."
+          },
+          {
+            "label": "특별한 경험",
+            "value": "한 번의 경험은 가능성을 보여 주지만 숙달을 증명하지 않습니다."
+          },
+          {
+            "label": "대응",
+            "value": "지금 실제로 나타나는 장애에 맞춰 기법을 선택합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "checkpoint-01",
+      "type": "CHECKPOINT",
+      "variant": "soft",
+      "sourceRef": "PDF 28~29쪽",
+      "question": "초보자가 한 번 높은 단계와 비슷한 경험을 했을 때 어떻게 이해해야 하나요?",
+      "choices": [
+        "현재 단계를 숙달했다는 증거로 삼습니다.",
+        "기초를 건너뛰고 그 경험을 재현합니다.",
+        "가능성은 인정하되 현재 기술을 계속 익힙니다.",
+        "단계가 오가므로 훈련 순서를 무시합니다."
+      ],
+      "answer": 2,
+      "explanation": "특별한 경험은 격려가 될 수 있지만, 일관된 기술의 숙달을 대신하지는 못합니다."
+    },
+    {
+      "id": "flow-01",
+      "type": "FLOW",
+      "variant": "path",
+      "title": "1~3단계: 방황에서 지속으로",
+      "sourceRef": "PDF 31~33쪽, 38쪽",
+      "message": "산만함 → 호흡을 잊음 → 마음의 방황으로 이어지며, 단계마다 다른 고리를 다룹니다.",
+      "steps": [
+        {
+          "kicker": "1단계",
+          "title": "수행 습관 확립",
+          "text": "앉을 시간을 정하고, 앉아 있는 동안 성실하게 수행합니다."
+        },
+        {
+          "kicker": "2단계",
+          "title": "마음의 방황 줄이기",
+          "text": "방황을 알아차린 ‘아하!’의 순간을 반기고 주의를 호흡으로 되돌립니다."
+        },
+        {
+          "kicker": "3단계",
+          "title": "망각과 졸림 극복",
+          "text": "호흡을 따라가고 중간에 점검해 호흡을 잊거나 잠드는 일이 드물어지게 합니다."
+        },
+        {
+          "kicker": "이정표 1",
+          "title": "지속적 주의",
+          "text": "명상 대상에 대한 주의가 지속되는 첫 이정표에 이릅니다."
+        }
+      ]
+    },
+    {
+      "id": "timeline-01",
+      "type": "TIMELINE",
+      "variant": "rail",
+      "title": "4~7단계: 배타적 주의와 전환",
+      "sourceRef": "PDF 33~35쪽, 38쪽",
+      "message": "6단계 뒤 이정표 2는 지속되는 배타적 주의, 7단계 뒤 이정표 3은 애씀 없는 안정입니다.",
+      "items": [
+        {
+          "date": "4단계",
+          "title": "큰 산만함·강한 둔함",
+          "description": "내면을 계속 알아차려 호흡이 배경으로 밀리거나 감각이 흐려지는 문제를 다룹니다."
+        },
+        {
+          "date": "5단계",
+          "title": "미세한 둔함",
+          "description": "호흡 감각과 주변 알아차림의 생생함이 줄어드는 것을 감지하고 신체 훑기로 보완합니다."
+        },
+        {
+          "date": "6단계",
+          "title": "미세한 산만함",
+          "description": "주의가 다른 대상으로 옮겨 가지 않도록 하면서 마음 상태도 알아차립니다."
+        },
+        {
+          "date": "7단계",
+          "title": "마음의 통합",
+          "description": "때로 노력을 늦추고, 애쓰지 않아도 안정과 명료함이 유지되는지 살핍니다."
+        }
+      ]
+    },
+    {
+      "id": "flow-02",
+      "type": "FLOW",
+      "variant": "ladder",
+      "title": "8~10단계: 좌선에서 일상으로",
+      "sourceRef": "PDF 36~39쪽",
+      "message": "애씀 없이 집중하는 능력을 바탕으로 희열이 성숙하고 평온과 평정이 일상에 스며듭니다.",
+      "steps": [
+        {
+          "kicker": "8단계",
+          "title": "감각의 진정",
+          "text": "명상 중 감각이 일시적으로 조용해지고 신체의 유연성과 희열이 나타납니다."
+        },
+        {
+          "kicker": "9단계",
+          "title": "희열의 강도 진정",
+          "text": "희열에 익숙해지며 그 흥분이 가라앉아 평온과 평정으로 바뀝니다."
+        },
+        {
+          "kicker": "10단계",
+          "title": "평온과 평정",
+          "text": "사마타의 특성이 방석에서 일어난 뒤에도 여러 시간 지속됩니다."
+        },
+        {
+          "kicker": "이정표 4",
+          "title": "마음 특성의 지속",
+          "text": "안정된 주의, 마음챙김, 희열, 평온과 평정이 일상에 스며듭니다."
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-02",
+      "type": "CHECKPOINT",
+      "variant": "focus",
+      "sourceRef": "PDF 36~37쪽",
+      "question": "10단계의 숙달을 보여 주는 기준은 무엇인가요?",
+      "choices": [
+        "좌선 중 감각이 처음 조용해집니다.",
+        "희열이 강해져 오히려 마음이 동요합니다.",
+        "호흡을 잊는 일이 처음 드물어집니다.",
+        "좌선 뒤에도 사마타의 특성이 여러 시간 이어집니다."
+      ],
+      "answer": 3,
+      "explanation": "10단계에서는 좌선 중에 발달한 마음의 특성이 방석을 떠난 뒤에도 지속됩니다."
+    },
+    {
+      "id": "flow-03",
+      "type": "FLOW",
+      "variant": "ribbon",
+      "title": "의도가 마음의 습관이 되기까지",
+      "sourceRef": "PDF 37~39쪽",
+      "message": "공을 잡는 연습처럼, 의도를 반복해 유지하면 알맞은 반응이 점차 익숙해집니다.",
+      "steps": [
+        {
+          "kicker": "의도",
+          "title": "반응의 방향 정하기",
+          "text": "무엇이 일어나든 현재 단계에 맞는 방식으로 반응하겠다는 의도를 세웁니다."
+        },
+        {
+          "kicker": "반복",
+          "title": "알맞게 반응하기",
+          "text": "방황을 알아차리면 부드럽지만 단호하게 호흡으로 돌아옵니다."
+        },
+        {
+          "kicker": "습관",
+          "title": "반응이 자연스러워짐",
+          "text": "같은 의도에서 나오는 행위가 반복되어 마음의 습관으로 자리 잡습니다."
+        }
+      ]
+    },
+    {
+      "id": "misconception-01",
+      "type": "MISCONCEPTION",
+      "variant": "flip",
+      "title": "억지로 당기지 않고 돌보기",
+      "sourceRef": "PDF 30~31쪽, 37~40쪽",
+      "message": "교재는 좌선과 일상을 분리하는 태도와 성과를 강요하는 조급함을 함께 경계합니다.",
+      "items": [
+        {
+          "misconception": "주의는 의지로 붙잡아야 빨리 안정됩니다.",
+          "correction": "묘목을 당겨도 빨리 자라지 않듯, 주의를 강요하기보다 의도를 성실히 유지합니다."
+        },
+        {
+          "misconception": "비범한 감각과 희열을 앞당기면 수행이 빨리 익습니다.",
+          "correction": "꽃봉오리를 억지로 열지 않듯, 특별한 경험을 좇기보다 제때 무르익도록 돌봅니다."
+        },
+        {
+          "misconception": "집중수행을 했다면 일상에 적용할 필요가 없습니다.",
+          "correction": "좌선에서 익힌 기술과 통찰이 삶에 스며들지 않으면 새는 양동이처럼 진전이 느려집니다."
+        }
+      ]
+    },
+    {
+      "id": "recap-01",
+      "type": "RECAP",
+      "variant": "checklist",
+      "title": "열 단계에서 기억할 것",
+      "sourceRef": "PDF 25~40쪽",
+      "message": "단계는 순위를 매기기 위한 것이 아니라 지금 무엇을 연습할지 알려 주는 지도입니다.",
+      "mustRemember": [
+        "안정된 주의와 마음챙김을 함께 길러 평온과 통찰의 조건을 마련합니다.",
+        "숙달 기술은 순서대로 쌓이지만, 한 번의 좌선에서도 경험은 단계를 오갈 수 있습니다.",
+        "네 이정표: 지속적 주의 → 배타적 주의 → 애씀 없는 안정 → 일상에서의 지속.",
+        "현재 단계에 맞는 의도를 반복해 습관을 기르고, 서두르지 않고 돌봅니다."
+      ],
+      "keywords": [
+        "안정된 주의",
+        "마음챙김",
+        "사마타·위빠사나",
+        "네 이정표",
+        "의도",
+        "일상 적용"
+      ],
+      "coreRelation": "현재의 장애에 맞는 의도 → 반복되는 마음의 행위 → 마음의 습관"
+    }
+  ],
+  "finalQuiz": {
+    "title": "종합 퀴즈 · 명상 훈련의 열 단계",
+    "questions": [
+      {
+        "id": "q01",
+        "type": "multiple_choice",
+        "category": "concept",
+        "variant": "concept",
+        "question": "교재가 안정된 주의와 마음챙김을 새의 두 날개에 비유한 이유는 무엇인가요?",
+        "choices": [
+          "평온과 통찰을 위해 두 능력을 함께 길러야 해서",
+          "안정된 주의만 충분하면 마음챙김이 불필요해서",
+          "두 능력 중 하나만 선택해 훈련해야 해서",
+          "마음챙김이 깊어지면 주의가 필요 없어져서"
+        ],
+        "answer": 0,
+        "explanation": "어느 한쪽만 강조하면 둔함이나 방황에 빠지기 쉽습니다.",
+        "relatedBlockId": "bigidea-01"
+      },
+      {
+        "id": "q02",
+        "type": "multiple_choice",
+        "category": "compare",
+        "variant": "compare",
+        "question": "기술의 숙달 순서와 실제 좌선 경험을 바르게 비교한 것은 무엇인가요?",
+        "choices": [
+          "두 경우 모두 오직 한 방향으로만 진행합니다.",
+          "숙달은 앞 기술에 기대고 경험은 단계를 오갑니다.",
+          "높은 단계의 경험이 한 번이면 기초는 생략합니다.",
+          "숙달에는 순서가 없고 좌선 경험에만 순서가 있습니다."
+        ],
+        "answer": 1,
+        "explanation": "앞 단계의 기술은 다음 단계의 토대이지만, 현재 경험은 좌선 중에도 변합니다.",
+        "relatedBlockId": "compare-01"
+      },
+      {
+        "id": "q03",
+        "type": "multiple_choice",
+        "category": "flow",
+        "variant": "sequence",
+        "question": "교재가 초보 단계에서 설명하는 장애의 순서는 무엇인가요?",
+        "choices": [
+          "망각 → 산만함 → 마음의 방황",
+          "마음의 방황 → 망각 → 산만함",
+          "산만함 → 망각 → 마음의 방황",
+          "마음의 방황 → 산만함 → 망각"
+        ],
+        "answer": 2,
+        "explanation": "산만함이 호흡을 지켜보려던 사실의 망각으로 이어지고, 그 뒤 마음이 방황합니다.",
+        "relatedBlockId": "flow-01"
+      },
+      {
+        "id": "q04",
+        "type": "multiple_choice",
+        "category": "compare",
+        "variant": "compare",
+        "question": "5단계와 6단계의 주요 과제를 옳게 연결한 것은 무엇인가요?",
+        "choices": [
+          "5단계: 습관 확립 / 6단계: 졸림 극복",
+          "5단계: 희열 진정 / 6단계: 평정 지속",
+          "5단계: 미세한 산만함 / 6단계: 미세한 둔함",
+          "5단계: 미세한 둔함 / 6단계: 미세한 산만함"
+        ],
+        "answer": 3,
+        "explanation": "5단계는 미세한 둔함을, 6단계는 미세한 산만함을 다룹니다.",
+        "relatedBlockId": "timeline-01"
+      },
+      {
+        "id": "q05",
+        "type": "multiple_choice",
+        "category": "author_claim",
+        "variant": "concept",
+        "question": "7단계 뒤 세 번째 이정표의 핵심은 무엇인가요?",
+        "choices": [
+          "애쓰지 않아도 배타적 주의와 마음챙김이 지속됨",
+          "처음으로 매일 명상하는 습관이 생김",
+          "특별한 감각의 강도가 계속 높아짐",
+          "명상을 하는 동안 호흡을 완전히 잊음"
+        ],
+        "answer": 0,
+        "explanation": "세 번째 이정표에서는 마음이 통합되며 노력 없이도 안정과 명료함이 유지됩니다.",
+        "relatedBlockId": "timeline-01"
+      },
+      {
+        "id": "q06",
+        "type": "multiple_choice",
+        "category": "cause_effect",
+        "variant": "cause-effect",
+        "question": "9단계에서 명상적 희열에 익숙해지면 어떤 변화가 일어나나요?",
+        "choices": [
+          "더 큰 흥분을 찾아 나서게 됩니다.",
+          "흥분이 가라앉아 평온과 평정으로 바뀝니다.",
+          "호흡 망각이 이 단계의 목표가 됩니다.",
+          "애씀 없는 주의가 처음 생겨납니다."
+        ],
+        "answer": 1,
+        "explanation": "9단계의 과제는 희열을 더 강하게 만드는 것이 아니라 희열을 성숙시키는 것입니다.",
+        "relatedBlockId": "flow-02"
+      },
+      {
+        "id": "q07",
+        "type": "multiple_choice",
+        "category": "misconception",
+        "variant": "correction",
+        "question": "교재의 정원 비유에 맞는 수행 태도는 무엇인가요?",
+        "choices": [
+          "방황할 때마다 자신을 꾸짖습니다.",
+          "좌선과 일상은 분리해 둡니다.",
+          "의도를 유지하고 성숙을 기다립니다.",
+          "희열이 빨리 나타나도록 애씁니다."
+        ],
+        "answer": 2,
+        "explanation": "정원사가 씨앗을 돌보듯 적절한 의도를 세우고 규칙적으로 수행합니다.",
+        "relatedBlockId": "misconception-01"
+      },
+      {
+        "id": "q08",
+        "type": "short_answer",
+        "category": "keyword",
+        "variant": "short",
+        "question": "의도에서 나온 마음의 행위가 반복되면 무엇이 된다고 설명하나요?",
+        "acceptableAnswers": [
+          "마음의 습관",
+          "마음의습관",
+          "습관"
+        ],
+        "requiredKeywords": [
+          "습관"
+        ],
+        "answer_text": "마음의 습관",
+        "explanation": "의도는 마음의 행위로 이어지고, 그 행위를 거듭하면 마음의 습관이 됩니다.",
+        "relatedBlockId": "flow-03"
+      }
+    ]
+  }
+}
